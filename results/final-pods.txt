@@ -1,0 +1,41 @@
+﻿NAMESPACE     NAME                                                   READY   STATUS             RESTARTS       AGE
+argocd        argocd-application-controller-0                        0/1     Running            0              5s
+argocd        argocd-redis-864694766-qqxsd                           1/1     Running            0              5s
+argocd        argocd-repo-server-5d4f475f97-c5wkv                    0/1     Init:0/1           0              5s
+argocd        argocd-server-58d4f5b659-dr8gw                         0/1     Running            0              5s
+boutique      adservice-84b79f4569-nqs2h                             1/1     Running            0              45m
+boutique      cartservice-574c7f4cdd-58sr6                           1/1     Running            0              3m9s
+boutique      cartservice-574c7f4cdd-hlwqq                           1/1     Running            0              45m
+boutique      checkoutservice-7ddc4696cf-pxjb9                       1/1     Running            0              45m
+boutique      currencyservice-6478b9fcf7-44bgz                       1/1     Running            0              11m
+boutique      currencyservice-6478b9fcf7-clf9v                       1/1     Running            0              45m
+boutique      currencyservice-6478b9fcf7-rrrh4                       1/1     Running            0              11m
+boutique      emailservice-59d546db77-rfwf9                          1/1     Running            1 (45m ago)    45m
+boutique      frontend-656568b7f5-22hbz                              1/1     Running            0              11m
+boutique      frontend-656568b7f5-2rh5d                              1/1     Running            0              12m
+boutique      frontend-656568b7f5-4c4sd                              1/1     Running            0              11m
+boutique      frontend-656568b7f5-rgxw4                              1/1     Running            0              5m10s
+boutique      frontend-656568b7f5-x68gt                              1/1     Running            0              11m
+boutique      paymentservice-78478447c-xmfsn                         1/1     Running            0              45m
+boutique      productcatalogservice-99c4c7c7f-4bz6h                  1/1     Running            0              45m
+boutique      productcatalogservice-99c4c7c7f-md955                  1/1     Running            0              5m10s
+boutique      productcatalogservice-99c4c7c7f-qfp98                  1/1     Running            0              11m
+boutique      recommendationservice-59654c7cb9-j9m9b                 0/1     Running            5 (52s ago)    45m
+boutique      recommendationservice-59654c7cb9-kmjtj                 0/1     CrashLoopBackOff   5 (35s ago)    11m
+boutique      redis-cart-6799d78795-sbtkk                            1/1     Running            0              45m
+boutique      shippingservice-57457d4b97-8j2gv                       1/1     Running            0              45m
+kube-system   coredns-559f6c778d-7cnlr                               1/1     Running            3 (60m ago)    3d4h
+kube-system   etcd-gitops                                            1/1     Running            2 (104m ago)   3d4h
+kube-system   kindnet-4qdx6                                          1/1     Running            2 (104m ago)   3d4h
+kube-system   kube-apiserver-gitops                                  1/1     Running            2 (104m ago)   3d4h
+kube-system   kube-controller-manager-gitops                         1/1     Running            2 (104m ago)   3d4h
+kube-system   kube-proxy-gv6th                                       1/1     Running            2 (104m ago)   3d4h
+kube-system   kube-scheduler-gitops                                  1/1     Running            2 (104m ago)   3d4h
+kube-system   metrics-server-768f9f6999-mjgs2                        1/1     Running            0              45m
+kube-system   storage-provisioner                                    1/1     Running            0              45m
+load          k6-5f8jd                                               0/1     Completed          0              6m55s
+monitoring    monitoring-kube-prometheus-operator-6b77dd6c5b-km7k5   1/1     Running            0              42m
+monitoring    monitoring-kube-state-metrics-ff7ff689b-m52pn          1/1     Running            6 (48m ago)    78m
+monitoring    monitoring-prometheus-node-exporter-5cpz8              1/1     Running            3 (48m ago)    78m
+monitoring    prometheus-monitoring-kube-prometheus-prometheus-0     2/2     Running            3 (48m ago)    78m
+probe         prober-84bf86f5fd-948xh                                1/1     Running            0              80m

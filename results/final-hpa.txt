@@ -1,0 +1,6 @@
+﻿NAME                    REFERENCE                          TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+cartservice             Deployment/cartservice             cpu: 51%/70%         1         3         2          12m
+currencyservice         Deployment/currencyservice         cpu: 183%/70%        1         3         3          12m
+frontend                Deployment/frontend                cpu: 138%/70%        1         5         5          12m
+productcatalogservice   Deployment/productcatalogservice   cpu: 35%/70%         1         3         3          12m
+recommendationservice   Deployment/recommendationservice   cpu: <unknown>/70%   1         2         2          12m
