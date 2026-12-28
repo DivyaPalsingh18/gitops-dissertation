@@ -3,3 +3,5 @@ A,smoke,redis,0
 A,smoke,server,9.5
 A,load,redis,0
 A,load,server,27.8
+A,stress,redis,0.1
+A,stress,server,30.4
