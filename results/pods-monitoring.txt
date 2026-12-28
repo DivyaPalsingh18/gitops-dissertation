@@ -1,0 +1,6 @@
+﻿NAME                                                   READY   STATUS    RESTARTS        AGE
+monitoring-grafana-6f869dfd89-7dvrw                    2/3     Running   1 (65s ago)     7m41s
+monitoring-kube-prometheus-operator-6b77dd6c5b-dfptp   1/1     Running   1 (2m34s ago)   7m41s
+monitoring-kube-state-metrics-ff7ff689b-m52pn          1/1     Running   1 (2m36s ago)   7m41s
+monitoring-prometheus-node-exporter-5cpz8              1/1     Running   0               7m41s
+prometheus-monitoring-kube-prometheus-prometheus-0     2/2     Running   0               7m1s

@@ -4,3 +4,5 @@
 14:10:23 DONE 1 cluster and clean start
 14:10:26 START 2 baseline from this repository
 14:11:08 DONE 2 baseline from this repository
+14:11:11 START 3 prometheus and grafana
+14:19:18 DONE 3 prometheus and grafana
