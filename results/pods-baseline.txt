@@ -1,0 +1,12 @@
+﻿NAME                                     READY   STATUS    RESTARTS      AGE
+adservice-84b79f4569-j6smd               1/1     Running   0             36s
+cartservice-574c7f4cdd-ftb48             1/1     Running   0             36s
+checkoutservice-7ddc4696cf-dj96l         1/1     Running   0             35s
+currencyservice-6478b9fcf7-d6b5z         1/1     Running   0             35s
+emailservice-59d546db77-kfj84            1/1     Running   1 (14s ago)   35s
+frontend-54b9f9678-mj7b2                 1/1     Running   0             35s
+paymentservice-78478447c-xksw7           1/1     Running   0             35s
+productcatalogservice-99c4c7c7f-fcfb5    1/1     Running   0             35s
+recommendationservice-59654c7cb9-9tmnv   1/1     Running   0             35s
+redis-cart-6799d78795-rppkt              1/1     Running   0             35s
+shippingservice-57457d4b97-744rw         1/1     Running   0             35s
