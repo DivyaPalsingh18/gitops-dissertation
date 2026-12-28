@@ -1,0 +1,2 @@
+env,profile,requests,req_per_s,error_pct,avg_ms,p95_ms,p99_ms,availability_pct,max_frontend_replicas
+A,smoke,166,2.74,0,124.1,192.6,1684.0,100,1

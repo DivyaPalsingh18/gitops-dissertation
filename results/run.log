@@ -81,3 +81,6 @@ timed out waiting for the condition on deployments/shippingservice
 14:56:02   A F5-delete-service #2 recovered=0 restore_s= availability=5.6
 14:56:43   A F5-delete-service #3 recovered=0 restore_s= availability=3.6
 14:56:44 DONE 4 fault trials without GitOps (A)
+14:56:48 START 5 load tests baseline (A)
+14:56:50   k6 A smoke running
+14:58:23   result A,smoke,166,2.74,0,124.1,192.6,1684.0,100,1

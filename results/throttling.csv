@@ -1,0 +1,3 @@
+env,profile,container,throttled_pct
+A,smoke,redis,0
+A,smoke,server,9.5
