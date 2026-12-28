@@ -1,0 +1,9 @@
+Laptop: 8 GB RAM, 8 logical CPUs. Docker memory: 3992608768 bytes.
+
+Phases 1-3 (28 Dec 2026): minikube node limited to 3 GiB memory and 4 CPUs.
+First Phase 4 attempt (from 14:19): shop pods crash-looped (health-check timeouts, load average about 26).
+No fault trial was recorded in that attempt.
+
+From about 14:50, for Phase 4 onwards:
+- node raised to 3500 MB memory and 8 CPUs (docker update)
+- Grafana scaled to 0 during measurements (start-demo.ps1 turns it back on)

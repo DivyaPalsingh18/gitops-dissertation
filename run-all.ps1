@@ -170,7 +170,11 @@ Phase 6 'argo cd and first sync (B)' {
   Sync-App 'kubernetes/overlays/baseline'
   Set-Content "$results\argocd-application.txt" (kubectl get application boutique -n argocd) -Encoding UTF8
 }
-Phase 7 'fault trials with GitOps (B)' { Run-Trials 'B' }
+Phase 7 'fault trials with GitOps (B)' {
+  $sync = (kubectl get application boutique -n argocd -o 'jsonpath={.status.sync.status}' 2>$null | Out-String).Trim()
+  if ($sync -ne 'Synced') { throw "Argo CD application is not Synced ('$sync'), so B trials were not run" }
+  Run-Trials 'B'
+}
 Phase 8 'optimised environment and load tests (C)' {
   Argo 1
   Sync-App 'kubernetes/overlays/optimised'

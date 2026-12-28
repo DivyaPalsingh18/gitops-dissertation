@@ -6,3 +6,78 @@
 14:11:08 DONE 2 baseline from this repository
 14:11:11 START 3 prometheus and grafana
 14:19:18 DONE 3 prometheus and grafana
+14:19:26 START 4 fault trials without GitOps (A)
+14:27:38   trial A F1-delete-pod #1 error: deployment.apps/adservice condition met
+deployment.apps/cartservice condition met
+deployment.apps/checkoutservice condition met
+deployment.apps/currencyservice condition met
+kubectl : timed out waiting for the condition on deployments/emailservice
+At C:\Users\divya\gitops-dissertation\run-all.ps1:23 char:33
++ ... ue { Must { kubectl wait deployment --all -n boutique --for=condition ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (timed out waiti...ts/emailservice:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+timed out waiting for the condition on deployments/frontend
+timed out waiting for the condition on deployments/paymentservice
+timed out waiting for the condition on deployments/productcatalogservice
+timed out waiting for the condition on deployments/recommendationservice
+timed out waiting for the condition on deployments/redis-cart
+timed out waiting for the condition on deployments/shippingservice
+14:35:39   trial A F1-delete-pod #2 error: kubectl : I1228 14:34:32.992498   19064 reflector.go:664] "Warning: watch ended with error" 
+reflector="k8s.io/client-go/tools/watch/informerwatcher.go:162" type="*unstructured.Unstructured" err="an error on the server (\"unable to decode an event 
+from the watch stream: http2: client connection lost\") has prevented the request from succeeding"
+At C:\Users\divya\gitops-dissertation\run-all.ps1:23 char:33
++ ... ue { Must { kubectl wait deployment --all -n boutique --for=condition ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (I1228 14:34:32....rom succeeding":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+timed out waiting for the condition on deployments/adservice
+timed out waiting for the condition on deployments/cartservice
+timed out waiting for the condition on deployments/checkoutservice
+timed out waiting for the condition on deployments/currencyservice
+timed out waiting for the condition on deployments/emailservice
+timed out waiting for the condition on deployments/frontend
+timed out waiting for the condition on deployments/paymentservice
+timed out waiting for the condition on deployments/productcatalogservice
+timed out waiting for the condition on deployments/recommendationservice
+timed out waiting for the condition on deployments/redis-cart
+timed out waiting for the condition on deployments/shippingservice
+14:43:40   trial A F1-delete-pod #3 error: kubectl : I1228 14:41:57.983047    8292 reflector.go:664] "Warning: watch ended with error" 
+reflector="k8s.io/client-go/tools/watch/informerwatcher.go:162" type="*unstructured.Unstructured" err="an error on the server (\"unable to decode an event 
+from the watch stream: http2: client connection lost\") has prevented the request from succeeding"
+At C:\Users\divya\gitops-dissertation\run-all.ps1:23 char:33
++ ... ue { Must { kubectl wait deployment --all -n boutique --for=condition ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (I1228 14:41:57....rom succeeding":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+timed out waiting for the condition on deployments/adservice
+timed out waiting for the condition on deployments/cartservice
+timed out waiting for the condition on deployments/checkoutservice
+timed out waiting for the condition on deployments/currencyservice
+timed out waiting for the condition on deployments/emailservice
+timed out waiting for the condition on deployments/frontend
+timed out waiting for the condition on deployments/paymentservice
+timed out waiting for the condition on deployments/productcatalogservice
+timed out waiting for the condition on deployments/recommendationservice
+timed out waiting for the condition on deployments/redis-cart
+timed out waiting for the condition on deployments/shippingservice
+14:47:55 START 4 fault trials without GitOps (A)
+14:48:41   A F1-delete-pod #1 recovered=1 restore_s=12.4 availability=34.8
+14:49:02   A F1-delete-pod #2 recovered=1 restore_s=12.6 availability=34.8
+14:49:21   A F1-delete-pod #3 recovered=1 restore_s=11.5 availability=33.3
+14:49:42   A F2-kill-container #1 recovered=1 restore_s=13.7 availability=38.5
+14:50:12   A F2-kill-container #2 recovered=1 restore_s=22.5 availability=22.9
+14:50:53   A F2-kill-container #3 recovered=1 restore_s=34.2 availability=20.4
+14:51:31   A F3-scale #1 recovered=0 restore_s= availability=100
+14:52:09   A F3-scale #2 recovered=0 restore_s= availability=97.7
+14:52:47   A F3-scale #3 recovered=0 restore_s= availability=97.9
+14:53:25   A F4-bad-image #1 recovered=0 restore_s= availability=98.1
+14:54:03   A F4-bad-image #2 recovered=0 restore_s= availability=100
+14:54:41   A F4-bad-image #3 recovered=0 restore_s= availability=100
+14:55:21   A F5-delete-service #1 recovered=0 restore_s= availability=3.9
+14:56:02   A F5-delete-service #2 recovered=0 restore_s= availability=5.6
+14:56:43   A F5-delete-service #3 recovered=0 restore_s= availability=3.6
+14:56:44 DONE 4 fault trials without GitOps (A)
