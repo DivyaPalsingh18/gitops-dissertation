@@ -1,0 +1,29 @@
+﻿apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: boutique-alerts
+  namespace: monitoring
+spec:
+  groups:
+    - name: boutique
+      rules:
+        - alert: DeploymentUnavailable
+          expr: kube_deployment_status_replicas_unavailable{namespace="boutique"} > 0
+          for: 15s
+          labels:
+            severity: critical
+          annotations:
+            summary: "{{ $labels.deployment }} has unavailable replicas"
+        - alert: ContainerRestarted
+          expr: increase(kube_pod_container_status_restarts_total{namespace="boutique"}[5m]) > 0
+          labels:
+            severity: warning
+          annotations:
+            summary: "{{ $labels.pod }} restarted"
+        - alert: ApplicationOutOfSync
+          expr: argocd_app_info{name="boutique", sync_status="OutOfSync"} == 1
+          for: 15s
+          labels:
+            severity: warning
+          annotations:
+            summary: "Live state differs from Git"

@@ -1,0 +1,18 @@
+﻿dex:
+  enabled: false
+notifications:
+  enabled: false
+configs:
+  cm:
+    timeout.reconciliation: 120s
+    timeout.reconciliation.jitter: 0s
+  params:
+    controller.self.heal.timeout.seconds: "5"
+    controller.self.heal.backoff.timeout.seconds: "5"
+    controller.self.heal.backoff.factor: "1"
+    controller.self.heal.backoff.cap.seconds: "5"
+controller:
+  metrics:
+    enabled: true
+    serviceMonitor:
+      enabled: true

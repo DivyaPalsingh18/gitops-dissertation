@@ -1,0 +1,38 @@
+﻿apiVersion: v1
+kind: Namespace
+metadata:
+  name: probe
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: prober
+  namespace: probe
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: prober
+  template:
+    metadata:
+      labels:
+        app: prober
+    spec:
+      containers:
+        - name: curl
+          image: curlimages/curl:8.11.1
+          command: ["/bin/sh", "-c"]
+          args:
+            - |
+              while true; do
+                out=$(curl -s -o /dev/null -m 2 -w '%{http_code} %{time_total}' http://frontend.boutique.svc.cluster.local/)
+                echo "PROBE $out"
+                sleep 0.5
+              done
+          resources:
+            requests:
+              cpu: 10m
+              memory: 16Mi
+            limits:
+              cpu: 50m
+              memory: 32Mi
