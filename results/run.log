@@ -91,3 +91,20 @@ timed out waiting for the condition on deployments/shippingservice
 15:10:58 DONE 5 load tests baseline (A)
 15:11:01 START 6 argo cd and first sync (B)
 15:12:56 DONE 6 argo cd and first sync (B)
+15:13:00 START 7 fault trials with GitOps (B)
+15:13:30   B F1-delete-pod #1 recovered=1 restore_s=12.6 availability=34.8
+15:13:51   B F1-delete-pod #2 recovered=1 restore_s=12.8 availability=34.8
+15:14:11   B F1-delete-pod #3 recovered=1 restore_s=12.3 availability=36.4
+15:14:33   B F2-kill-container #1 recovered=1 restore_s=14.5 availability=37
+15:15:03   B F2-kill-container #2 recovered=1 restore_s=22.6 availability=27.8
+15:15:47   B F2-kill-container #3 recovered=1 restore_s=35.4 availability=13
+15:15:56   B F3-scale #1 recovered=1 restore_s=1.9 availability=100
+15:16:06   B F3-scale #2 recovered=1 restore_s=1.2 availability=100
+15:16:15   B F3-scale #3 recovered=1 restore_s=1.8 availability=100
+15:16:25   B F4-bad-image #1 recovered=1 restore_s=1.2 availability=100
+15:16:35   B F4-bad-image #2 recovered=1 restore_s=2.7 availability=100
+15:16:45   B F4-bad-image #3 recovered=1 restore_s=1.6 availability=100
+15:16:53   B F5-delete-service #1 recovered=1 restore_s=1.1 availability=71.4
+15:17:04   B F5-delete-service #2 recovered=1 restore_s=2.3 availability=66.7
+15:17:16   B F5-delete-service #3 recovered=1 restore_s=3.7 availability=54.5
+15:17:18 DONE 7 fault trials with GitOps (B)
