@@ -113,3 +113,4 @@ timed out waiting for the condition on deployments/shippingservice
 15:23:33   result C,load,10563,31.91,0,475.6,1010.1,1375.0,99.7,4
 15:23:39   k6 C stress running
 15:30:24   result C,stress,33353,85.41,0,599.7,1890.7,3612.6,97,5
+15:30:29 DONE 8 optimised environment and load tests (C)
