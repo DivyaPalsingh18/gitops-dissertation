@@ -90,3 +90,4 @@ timed out waiting for the condition on deployments/shippingservice
 15:10:55   result A,stress,16337,41.80,0,1595.4,3102.1,3696.7,77.8,1
 15:10:58 DONE 5 load tests baseline (A)
 15:11:01 START 6 argo cd and first sync (B)
+15:12:56 DONE 6 argo cd and first sync (B)
