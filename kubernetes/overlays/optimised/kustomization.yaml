@@ -1,0 +1,22 @@
+# Environment C: autoscaling plus more CPU for the frontend.
+# Deployments managed by an HPA have no replicas entry, so Argo CD and the HPA do not fight.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+  - hpa.yaml
+replicas:
+  - name: adservice
+    count: 1
+  - name: checkoutservice
+    count: 1
+  - name: emailservice
+    count: 1
+  - name: paymentservice
+    count: 1
+  - name: shippingservice
+    count: 1
+  - name: redis-cart
+    count: 1
+patches:
+  - path: frontend-resources.yaml

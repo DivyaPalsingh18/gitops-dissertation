@@ -1,4 +1,4 @@
-﻿import http from 'k6/http';
+import http from 'k6/http';
 import { check, sleep } from 'k6';
 
 const BASE = __ENV.TARGET_URL || 'http://localhost:8080';
@@ -6,9 +6,9 @@ const PRODUCTS = ['OLJCESPC7Z', '66VCHSJNUP', '1YMWWN1N4O', 'L9ECAV7KIM', '2ZYFJ
 
 const stage = (duration, target) => ({ duration, target });
 const PROFILES = {
-  smoke: [stage('30s', 2), stage('1m', 2)],
-  load: [stage('1m', 30), stage('5m', 30), stage('30s', 0)],
-  stress: [stage('2m', 40), stage('2m', 80), stage('2m', 120), stage('2m', 160), stage('30s', 0)],
+  smoke: [stage('30s', 2), stage('30s', 2)],
+  load: [stage('1m', 30), stage('4m', 30), stage('30s', 0)],
+  stress: [stage('90s', 40), stage('90s', 80), stage('90s', 120), stage('90s', 160), stage('30s', 0)],
   spike: [stage('1m', 5), stage('10s', 150), stage('2m', 150), stage('10s', 5), stage('2m', 5)],
   soak: [stage('1m', 30), stage('20m', 30), stage('30s', 0)],
 };

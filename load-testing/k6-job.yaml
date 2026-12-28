@@ -1,0 +1,25 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: k6
+  namespace: load
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: k6
+          image: grafana/k6:latest
+          args: ["run", "/scripts/boutique.js"]
+          env:
+            - {name: PROFILE, value: PROFILE_NAME}
+            - {name: TARGET_URL, value: "http://frontend.boutique.svc.cluster.local"}
+          resources:
+            requests: {cpu: 100m, memory: 100Mi}
+            limits: {cpu: "1", memory: 400Mi}
+          volumeMounts:
+            - {name: script, mountPath: /scripts}
+      volumes:
+        - name: script
+          configMap: {name: k6-script}
