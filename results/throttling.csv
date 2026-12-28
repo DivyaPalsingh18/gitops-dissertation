@@ -5,3 +5,5 @@ A,load,redis,0
 A,load,server,27.8
 A,stress,redis,0.1
 A,stress,server,30.4
+C,load,redis,0.1
+C,load,server,27.4

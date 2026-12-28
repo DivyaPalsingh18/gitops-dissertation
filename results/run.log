@@ -108,3 +108,6 @@ timed out waiting for the condition on deployments/shippingservice
 15:17:04   B F5-delete-service #2 recovered=1 restore_s=2.3 availability=66.7
 15:17:16   B F5-delete-service #3 recovered=1 restore_s=3.7 availability=54.5
 15:17:18 DONE 7 fault trials with GitOps (B)
+15:17:23 START 8 optimised environment and load tests (C)
+15:17:51   k6 C load running
+15:23:33   result C,load,10563,31.91,0,475.6,1010.1,1375.0,99.7,4
