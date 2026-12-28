@@ -84,3 +84,5 @@ timed out waiting for the condition on deployments/shippingservice
 14:56:48 START 5 load tests baseline (A)
 14:56:50   k6 A smoke running
 14:58:23   result A,smoke,166,2.74,0,124.1,192.6,1684.0,100,1
+14:58:28   k6 A load running
+15:04:08   result A,load,9576,28.99,0,557.7,1131.7,1461.6,99.6,1
